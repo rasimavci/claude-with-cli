@@ -1,0 +1,12 @@
+{
+  "name": "using-claude-with-cli",
+  "version": "1.0.0",
+  "description": "Claude Code CLI aracını lokal ortamda kullanmayı gösteren örnek proje.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
